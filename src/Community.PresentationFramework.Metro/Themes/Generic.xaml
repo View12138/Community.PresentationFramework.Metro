@@ -1,0 +1,66 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:metro_extensions="clr-namespace:Metro.Extensions">
+
+    <ResourceDictionary.MergedDictionaries>
+        <metro_extensions:SystemThemeDictionary />
+        
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/DefaultContextMenu.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/DefaultFocusVisualStyle.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/Fonts.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/StaticColors.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/Variables.xaml" />
+
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Button.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListBoxItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListView.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListViewItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Menu.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/MenuItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/NavigationWindow.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Page.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/PasswordBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ProgressBar.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/RadioButton.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/RepeatButton.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ResizeGrip.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/RichTextBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ScrollBar.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ScrollViewer.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Separator.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Slider.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/StatusBar.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/StatusBarItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/TabControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/TextBlock.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/TextBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Thumb.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ToggleButton.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ToolBar.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ToolTip.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/TreeView.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/TreeViewItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/UserControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Window.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Calendar.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/CheckBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/CollectionViewGroup.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ComboBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ContentControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ContextMenu.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DataGrid.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DatePicker.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DocumentViewer.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Expander.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Frame.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GridSplitter.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GridView.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GroupBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GroupItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/HeaderedContentControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Hyperlink.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ItemsControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Label.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListBox.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>
