@@ -147,6 +147,10 @@ public partial class App : Application
             services.AddSingleton<SettingsPageViewModel>();
         }).Build();
 
+    public App()
+    {
+        this.RequestedTheme = ApplicationTheme.System;
+    }
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
@@ -156,8 +160,7 @@ public partial class App : Application
         this.ApplyDeemphasizedTextOpacity();
         this.MainWindow = _host.Services.GetRequiredService<MainWindow>();
         this.MainWindow.Visibility = Visibility.Visible;
-        this.InitializeMetroTheme();
-        //this.CustomAccentColor = SystemColorsCompat.DefaultAccentColor;
+        this.InitializeMetroTheme(this.RequestedTheme!.Value, SystemColorsCompat.DefaultAccentColor);
     }
 
     // Dimmed text fails the 4.5:1 minimum under some high-contrast themes (e.g. Desert), so render
