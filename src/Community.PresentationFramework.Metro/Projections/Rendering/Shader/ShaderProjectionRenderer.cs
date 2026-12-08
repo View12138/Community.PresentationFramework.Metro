@@ -77,8 +77,9 @@ internal sealed class ShaderProjectionRenderer
         Size size = _element.RenderSize;
         if (_element is FrameworkElement element)
         {
-            size = new Size(element.ActualWidth + element.Margin.Left + element.Margin.Right,
-                element.ActualHeight + element.Margin.Top + element.Margin.Bottom);
+            var width = Math.Max(0, element.ActualWidth + element.Margin.Left + element.Margin.Right);
+            var height = Math.Max(0, element.ActualHeight + element.Margin.Top + element.Margin.Bottom);
+            size = new Size(width, height);
         }
         Projection projection = _element.Projection;
 

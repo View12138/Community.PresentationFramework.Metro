@@ -1,4 +1,5 @@
 ﻿using Metro.Extensions;
+using System.Windows.Controls.Primitives;
 using System.Windows.Documents;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
@@ -70,6 +71,40 @@ namespace WPFGallery.Views
                     default:
                         break;
                 }
+            }
+        }
+
+        private void AccentColor_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if(Change_AccentColor.SelectedItem is ComboBoxItem selectedItem)
+            {
+                string selectedValue = selectedItem.Content.ToString();
+                switch (selectedValue)
+                {
+                    case "Use system setting":
+                        Application.Current.CustomAccentColor = null;
+                        foreach (var accentColor in ViewModel.AccentBrushes)
+                        {
+                            accentColor.IsCheck = false;
+                        }
+                        break;
+                    default:
+                        break;
+                }
+            }
+        }
+
+        private void AccentColor_Checked(object sender, RoutedEventArgs e)
+        {
+            var button = (ToggleButton)sender;
+            Change_AccentColor.SelectedIndex = 1;
+            foreach (var accentColor in ViewModel.AccentBrushes)
+            {
+                if (accentColor.Color.Color == ((SolidColorBrush)button.Background).Color)
+                {
+                    Application.Current.CustomAccentColor = accentColor.Color.Color;
+                }
+                else accentColor.IsCheck = false;
             }
         }
     }

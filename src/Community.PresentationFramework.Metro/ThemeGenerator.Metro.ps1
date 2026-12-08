@@ -1,18 +1,15 @@
-$themeColors=@("Light", "Dark", "HC", "System");
+$themeColors=@("Light", "Dark", "HC");
 
 $currentDir = Get-Location
-$fluentThemeDir = Get-Location
 
-$styleFilesDir = Join-Path $fluentThemeDir "Styles"
-$resouceFilesDir = Join-Path $fluentThemeDir "Resources"
+$styleFilesDir = Join-Path $currentDir "Styles"
+$resouceFilesDir = Join-Path $currentDir "Resources"
+$storyboardFilesDir = Join-Path $currentDir "Transitions\Storyboards"
 
 foreach($themeColor in $themeColors)
 {
-    $outFilePath = Join-Path $fluentThemeDir "Themes\Metro.$themeColor.xaml"
+    $outFilePath = Join-Path $currentDir "Themes\Metro.$themeColor.xaml"
     $themeColorFilePath = Join-Path $resouceFilesDir "Theme\$themeColor.xaml"
-    if($themeColor -eq "System") {
-        $outFilePath = Join-Path $fluentThemeDir "Themes\Metro.xaml"
-    }
    
     [xml]$combinedXaml = '
     <!--=================================================================
@@ -34,24 +31,24 @@ foreach($themeColor in $themeColors)
             xmlns:system="clr-namespace:System;assembly=System.Runtime"
             xmlns:ui="clr-namespace:System.Windows.Documents;assembly=PresentationUI"
             xmlns:base="clr-namespace:System.Windows;assembly=WindowsBase"
-            xmlns:local="clr-namespace:Metro.Extensions">
+            xmlns:local="clr-namespace:Metro.Extensions"
+            xmlns:projection="clr-namespace:Metro.Projections">
         </ResourceDictionary>'
                         
     foreach ($file in Get-ChildItem $resouceFilesDir -Filter "*.xaml") {
-        if($file.BaseName -eq "Metro") {
-            continue
-        }
         [xml]$currentXaml = Get-Content $file.FullName -Encoding UTF8
-        
         $combinedXaml.ResourceDictionary.InnerXml += $currentXaml.ResourceDictionary.InnerXml
     }
     
-    if($themeColor -ne "System") {
-        [xml]$themeColorXaml = Get-Content $themeColorFilePath -Encoding UTF8
-        $combinedXaml.ResourceDictionary.InnerXml += $themeColorXaml.ResourceDictionary.InnerXml
-    }
+    [xml]$themeColorXaml = Get-Content $themeColorFilePath -Encoding UTF8
+    $combinedXaml.ResourceDictionary.InnerXml += $themeColorXaml.ResourceDictionary.InnerXml
     
     foreach ($file in Get-ChildItem $styleFilesDir -Filter "*.xaml") {
+        [xml]$currentXaml = Get-Content $file.FullName -Encoding UTF8
+        $combinedXaml.ResourceDictionary.InnerXml += $currentXaml.ResourceDictionary.InnerXml
+    }
+    
+    foreach ($file in Get-ChildItem $storyboardFilesDir -Filter "*.xaml") {
         [xml]$currentXaml = Get-Content $file.FullName -Encoding UTF8
         $combinedXaml.ResourceDictionary.InnerXml += $currentXaml.ResourceDictionary.InnerXml
     }

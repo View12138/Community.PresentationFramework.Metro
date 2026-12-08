@@ -3,15 +3,39 @@
                     xmlns:metro_extensions="clr-namespace:Metro.Extensions">
 
     <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/Theme/Dark.xaml" />
         <metro_extensions:SystemThemeDictionary />
-        
+
+        <!--#region Resources-->
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/DefaultContextMenu.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/DefaultFocusVisualStyle.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/Fonts.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/StaticColors.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Resources/Variables.xaml" />
+        <!--#endregion -->
 
+        <!--#region Styles-->
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Button.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Calendar.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/CheckBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/CollectionViewGroup.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ComboBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ContentControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ContextMenu.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DataGrid.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DatePicker.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DocumentViewer.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Expander.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Frame.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GridSplitter.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GridView.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GroupBox.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GroupItem.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/HeaderedContentControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Hyperlink.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ItemsControl.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Label.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListBox.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListBoxItem.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListView.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListViewItem.xaml" />
@@ -42,25 +66,37 @@
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/TreeViewItem.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/UserControl.xaml" />
         <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Window.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Calendar.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/CheckBox.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/CollectionViewGroup.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ComboBox.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ContentControl.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ContextMenu.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DataGrid.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DatePicker.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/DocumentViewer.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Expander.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Frame.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GridSplitter.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GridView.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GroupBox.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/GroupItem.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/HeaderedContentControl.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Hyperlink.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ItemsControl.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/Label.xaml" />
-        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Styles/ListBox.xaml" />
+        <!--#endregion -->
+
+        <!--#region Transitions/Storyboards-->
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/Roll.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateIn180Clockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateIn180CounterClockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateIn90Clockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateIn90CounterClockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateOut180Clockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateOut180CounterClockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateOut90Clockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/RotateOut90CounterClockwise.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideDownFadeIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideDownFadeOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideLeftFadeIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideLeftFadeOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideRightFadeIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideRightFadeOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideUpFadeIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SlideUpFadeOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SwivelBackwardIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SwivelBackwardOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SwivelForwardIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SwivelForwardOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SwivelFullScreenIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/SwivelFullScreenOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/TurnstileBackwardIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/TurnstileBackwardOut.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/TurnstileForwardIn.xaml" />
+        <ResourceDictionary Source="/Community.PresentationFramework.Metro;component/Transitions/Storyboards/TurnstileForwardOut.xaml" />
+        <!--#endregion -->
+        
     </ResourceDictionary.MergedDictionaries>
 </ResourceDictionary>

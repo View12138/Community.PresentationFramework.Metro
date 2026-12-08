@@ -96,7 +96,7 @@ internal static class ThemeManager
         {
             colors = AccentColorGenerator.Generate(SystemColorsCompat.DefaultAccentColor);
         }
-        ResourceDictionary resources = GetThemeDictionary(application.RequestedTheme ?? ApplicationTheme.System);
+        ResourceDictionary resources = GetThemeDictionary(application.RequestedTheme);
         resources[SystemColorsCompat.AccentColorKey] = colors.AccentColor;
         resources[SystemColorsCompat.AccentColorLight1Key] = colors.AccentColorLight1;
         resources[SystemColorsCompat.AccentColorLight2Key] = colors.AccentColorLight2;

@@ -2,7 +2,7 @@
 
 public enum ApplicationTheme
 {
-    Light = 0,
+    System = 0,
+    Light,
     Dark,
-    System,
 }

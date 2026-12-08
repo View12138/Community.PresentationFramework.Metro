@@ -5,7 +5,7 @@ namespace Metro.Extensions;
 
 public static class SystemColorsCompat
 {
-    public static readonly Color DefaultAccentColor = Color.FromRgb(0x00, 0x78, 0xD4);
+    public static readonly Color DefaultAccentColor = AccentColors.Cobalt;
 
 #if NET9_0_OR_GREATER
     public static ResourceKey AccentColorKey => SystemColors.AccentColorKey;

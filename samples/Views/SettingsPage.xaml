@@ -41,7 +41,7 @@
         <ScrollViewer Grid.Row="1" Margin="0,0,0,24" Padding="0,0,24,0">
             <StackPanel>
                 <TextBlock Text="Appearance &amp; behavior" FontWeight="SemiBold" Margin="10" FontSize="14"/>
-                <Grid Background="Transparent" Margin="0,0,0,20">
+                <Grid Background="Transparent" Margin="0,0,0,5">
                     <Border Background="{DynamicResource ExpanderHeaderBackground}" BorderBrush="{DynamicResource ExpanderHeaderBorderBrush}" BorderThickness="{StaticResource ExpanderBorderThemeThickness}" Padding="{StaticResource ExpanderPadding}" CornerRadius="{DynamicResource ControlCornerRadius}">
                         <Grid>
                             <Grid.ColumnDefinitions>
@@ -50,7 +50,7 @@
                                 <ColumnDefinition Width="Auto" />
                             </Grid.ColumnDefinitions>
 
-                            <TextBlock x:Name="AppIcon" AutomationProperties.Name="App Icon" Grid.Column="0" Width="20" Height="20"  Margin="10,5,10,5" VerticalAlignment="Center" FontFamily="{StaticResource SymbolThemeFontFamily}" Text="&#xE790;" FontSize="20"/>
+                            <TextBlock x:Name="AppIcon" AutomationProperties.Name="App Icon" Grid.Column="0" Width="20" Height="20"  Margin="10,5,10,5" VerticalAlignment="Center" FontFamily="{StaticResource SymbolThemeFontFamily}" Text="&#xE771;" FontSize="20"/>
 
                             <StackPanel
                                 Grid.Column="1"
@@ -60,7 +60,7 @@
                                 <TextBlock Opacity="{DynamicResource DeemphasizedTextOpacity}" FontSize="12" Style="{StaticResource CaptionTextBlockStyle}">Select which app theme to display</TextBlock>
                             </StackPanel>
 
-                        
+
                             <ComboBox x:Name="Change_ThemeMode" MinWidth="200" HorizontalAlignment="Right" SelectedIndex="2" Grid.Column="2" AutomationProperties.Name="Change ThemeMode" SelectionChanged="ThemeMode_SelectionChanged" Margin="10">
                                 <ComboBoxItem Content="Light" />
                                 <ComboBoxItem Content="Dark" />
@@ -69,6 +69,125 @@
                         </Grid>
                     </Border>
                 </Grid>
+
+                <Expander Margin="0,0,0,20">
+                    <Expander.Header>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+
+                            <TextBlock x:Name="AccentColorIcon" AutomationProperties.Name="AccentColor Icon" Grid.Column="0" Width="20" Height="20"  Margin="10,5,10,5" VerticalAlignment="Center" FontFamily="{StaticResource SymbolThemeFontFamily}" Text="&#xE790;" FontSize="20"/>
+
+                            <StackPanel Grid.Column="1" Margin="12" Orientation="Vertical" VerticalAlignment="Center">
+                                <TextBlock Text="Accent color" FontSize="14" />
+                            </StackPanel>
+
+                            <ComboBox x:Name="Change_AccentColor" MinWidth="200" HorizontalAlignment="Right" SelectedIndex="0" Grid.Column="2" AutomationProperties.Name="Change Accent Color" SelectionChanged="AccentColor_SelectionChanged" Margin="10">
+                                <ComboBoxItem Content="Use system setting" />
+                                <ComboBoxItem Content="Use preset color" />
+                            </ComboBox>
+                        </Grid>
+                    </Expander.Header>
+                    <Expander.Content>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Grid.Resources>
+                                <Style TargetType="ToggleButton" BasedOn="{StaticResource DefaultToggleButtonStyle}">
+                                    <Setter Property="Width" Value="50" />
+                                    <Setter Property="Height" Value="50" />
+                                    <Setter Property="Margin" Value="0,0,3,3" />
+                                    <Setter Property="BorderThickness" Value="0" />
+                                    <Setter Property="Padding" Value="0" />
+                                    <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+                                    <Setter Property="BorderBrush" Value="Transparent" />
+
+                                    <Setter Property="Template">
+                                        <Setter.Value>
+                                            <ControlTemplate TargetType="{x:Type ToggleButton}">
+                                                <Border
+                                                    x:Name="ContentBorder"
+                                                    Width="{TemplateBinding Width}"
+                                                    Height="{TemplateBinding Height}"
+                                                    MinWidth="{TemplateBinding MinWidth}"
+                                                    MinHeight="{TemplateBinding MinHeight}"
+                                                    Padding="{TemplateBinding Padding}"
+                                                    HorizontalAlignment="{TemplateBinding HorizontalAlignment}"
+                                                    VerticalAlignment="{TemplateBinding VerticalAlignment}"
+                                                    Background="{TemplateBinding Background}"
+                                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                                    CornerRadius="{TemplateBinding Border.CornerRadius}">
+                                                    <Grid>
+                                                        <ContentPresenter
+                                                        x:Name="ContentPresenter"
+                                                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                        RecognizesAccessKey="True"
+                                                        Content="{TemplateBinding Content}"
+                                                        TextElement.Foreground="{TemplateBinding Foreground}"
+                                                        TextElement.FontSize="{TemplateBinding FontSize}"/>
+                                                        <Grid x:Name="CheckMarkGrid" VerticalAlignment="Top" HorizontalAlignment="Right" Visibility="Collapsed">
+                                                            <Rectangle Width="18" Height="18"
+                                                                   Fill="{DynamicResource TextControlForeground}"/>
+                                                            <TextBlock FontSize="13" Margin="2" Foreground="{DynamicResource TextOnAccentFillColorPrimaryBrush}"
+                                                                   HorizontalAlignment="Center" Text="&#xE65F;" FontFamily="{DynamicResource SymbolThemeFontFamily}"/>
+                                                        </Grid>
+                                                    </Grid>
+                                                </Border>
+                                                <ControlTemplate.Triggers>
+                                                    <MultiTrigger>
+                                                        <MultiTrigger.Conditions>
+                                                            <Condition Property="IsChecked" Value="True" />
+                                                        </MultiTrigger.Conditions>
+                                                        <Setter Property="BorderBrush" Value="{DynamicResource TextControlForeground}" />
+                                                        <Setter Property="BorderThickness" Value="2" />
+                                                        <Setter TargetName="CheckMarkGrid" Property="Visibility" Value="Visible" />
+                                                    </MultiTrigger>
+                                                    <MultiTrigger>
+                                                        <MultiTrigger.Conditions>
+                                                            <Condition Property="IsMouseOver" Value="True" />
+                                                        </MultiTrigger.Conditions>
+                                                        <Setter Property="BorderBrush" Value="{DynamicResource TextControlForeground}" />
+                                                        <Setter Property="BorderThickness" Value="2" />
+                                                    </MultiTrigger>
+                                                </ControlTemplate.Triggers>
+                                            </ControlTemplate>
+                                        </Setter.Value>
+                                    </Setter>
+                                </Style>
+                            </Grid.Resources>
+                            <Border Grid.Row="0" Style="{StaticResource SettingsCardStyle}">
+                                <Grid Margin="48,0,16,0">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="*" />
+                                    </Grid.RowDefinitions>
+                                    <TextBlock Grid.Row="0" Text="preset colors" Margin="0,0,0,6"/>
+                                    <ItemsControl MaxWidth="400" HorizontalAlignment="Left" Grid.Row="1" ItemsSource="{Binding ViewModel.AccentBrushes}">
+                                        <ItemsControl.ItemsPanel>
+                                            <ItemsPanelTemplate>
+                                                <WrapPanel/>
+                                            </ItemsPanelTemplate>
+                                        </ItemsControl.ItemsPanel>
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <WrapPanel>
+                                                    <ToggleButton ToolTip="{Binding Name}" Checked="AccentColor_Checked" IsChecked="{Binding IsCheck}" Background="{Binding Color}"/>
+                                                </WrapPanel>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Expander.Content>
+                </Expander>
 
                 <TextBlock Text="About" FontWeight="SemiBold" Margin="10" FontSize="14"/>
                 <Expander AutomationProperties.Name="WPF Gallery Preview">

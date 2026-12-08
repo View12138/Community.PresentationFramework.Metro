@@ -6,14 +6,14 @@ namespace Metro.Extensions;
 
 public static class ApplicationExtension
 {
-    private static readonly ConcurrentDictionary<Application, ApplicationTheme?> requestThemes = [];
+    private static readonly ConcurrentDictionary<Application, ApplicationTheme> requestThemes = [];
     private static readonly ConcurrentDictionary<Application, Color?> requestColors = [];
 
     extension(Application application)
     {
-        public ApplicationTheme? RequestedTheme
+        public ApplicationTheme RequestedTheme
         {
-            get => requestThemes.GetOrAdd(application, (ApplicationTheme?)null);
+            get => requestThemes.GetValueOrDefault(application, ApplicationTheme.System);
             set
             {
                 if (requestThemes.TryGetValue(application, out var current) && value == current)
@@ -25,12 +25,10 @@ public static class ApplicationExtension
 
         public Color? CustomAccentColor
         {
-            get => requestColors.GetOrAdd(application, (Color?)null);
+            get => requestColors.GetValueOrDefault(application);
             set
             {
                 if (requestColors.TryGetValue(application, out var current) && value == current)
-                { return; }
-                else if (value == null)
                 { return; }
                 requestColors.AddOrUpdate(application, value, (app, oldTheme) => value);
                 ThemeManager.RefershMetroTheme(application);
